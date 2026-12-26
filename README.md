@@ -24,3 +24,9 @@ kubectl get events --sort-by='.lastTimestamp'
 ![Manifestes Spring K8s](captures/01-manifestes-spring-k8s.png)
 
 > **Remarque :** Aucun cluster Kubernetes actif n'était configuré sur ce poste lors de la génération. Les étapes runtime (`kubectl apply`, scaling, rolling update, rollback) nécessitent un cluster actif.
+
+## Captures GitHub réelles
+
+**Page principale du dépôt GitHub.**
+
+![Dépôt GitHub](captures/02-github-repo.png)
