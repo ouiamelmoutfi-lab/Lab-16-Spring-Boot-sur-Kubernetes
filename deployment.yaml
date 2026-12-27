@@ -16,6 +16,7 @@ spec:
     spec:
       containers:
       - name: spring-boot-container
-        image: ghcr.io/spring-projects/spring-petclinic:latest
+        image: spring-boot-demo:2.0
+        imagePullPolicy: IfNotPresent
         ports:
         - containerPort: 8080
