@@ -43,3 +43,7 @@ Réalisation complète et réelle du Lab 16 sur le cluster **Kubernetes `docker-
 **Figure 09 — Page principale du dépôt GitHub.**
 
 ![Dépôt GitHub Lab 16](captures/09-github-repo.png)
+
+**Figure 10 — Endpoint `/hello` servi depuis Kubernetes dans le navigateur (`http://localhost:8096/hello`).**
+
+![Navigateur Spring Boot K8s](captures/10-browser-hello.png)
